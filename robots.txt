@@ -4,4 +4,4 @@ Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 
-Sitemap: https://akitalabsinc.github.io/meshtoshape-downloads/sitemap.xml
+Sitemap: https://akitalabsinc.github.io/MeshToShape/sitemap.xml

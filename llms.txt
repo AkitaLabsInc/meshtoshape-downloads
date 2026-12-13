@@ -8,8 +8,8 @@ Onshape is optional. A writable Onshape workspace is required for STEP upload, s
 
 ## Product information
 
-- [MeshToShape product website](https://akitalabsinc.github.io/meshtoshape-downloads/): Features, conversion workflow, screenshots, and FAQs.
-- [Sample files](https://akitalabsinc.github.io/meshtoshape-downloads/#downloads): An STL cube and the matching checked STEP solid.
-- [Seat pricing](https://akitalabsinc.github.io/meshtoshape-downloads/#pricing): Commercial annual named-seat pricing by region.
-- [Demo and availability](https://akitalabsinc.github.io/meshtoshape-downloads/#contact): Contact Akita Labs Inc. at info@akitalabs.ca for a demo or platform availability.
+- [MeshToShape product website](https://akitalabsinc.github.io/MeshToShape/): Features, conversion workflow, screenshots, and FAQs.
+- [Sample files](https://akitalabsinc.github.io/MeshToShape/#downloads): An STL cube and the matching checked STEP solid.
+- [Seat pricing](https://akitalabsinc.github.io/MeshToShape/#pricing): Commercial annual named-seat pricing by region.
+- [Demo and availability](https://akitalabsinc.github.io/MeshToShape/#contact): Contact Akita Labs Inc. at info@akitalabs.ca for a demo or platform availability.
 - [Akita Labs Inc.](https://akitalabs.ca): Publisher. 4551 Zimmerman Ave, Niagara Falls, ON, Canada.
