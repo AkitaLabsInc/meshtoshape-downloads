@@ -1,0 +1,15 @@
+# MeshToShape
+
+> MeshToShape is a local STL to STEP converter from Akita Labs Inc. It turns ASCII or binary STL meshes into checked STEP solids for CAD workflows.
+
+MeshToShape runs on the user's computer and opens in a browser. Users can inspect mesh face clusters, choose millimetres or inches, repair supported topology issues, and recover compatible holes, bosses, cylinders, and countersinks. After writing a STEP file, the software reopens it, checks the solid, and compares sampled surfaces against the export tolerance. STEP contains the resulting CAD geometry.
+
+Onshape is optional. A writable Onshape workspace is required for STEP upload, supported native extrusion and revolve features, and Parasolid (.x_t) export through Onshape. Local STEP conversion works without an Onshape account.
+
+## Product information
+
+- [MeshToShape product website](https://akitalabsinc.github.io/meshtoshape-downloads/): Features, conversion workflow, screenshots, and FAQs.
+- [Sample files](https://akitalabsinc.github.io/meshtoshape-downloads/#downloads): An STL cube and the matching checked STEP solid.
+- [Seat pricing](https://akitalabsinc.github.io/meshtoshape-downloads/#pricing): Commercial annual named-seat pricing by region.
+- [Demo and availability](https://akitalabsinc.github.io/meshtoshape-downloads/#contact): Contact Akita Labs Inc. at info@akitalabs.ca for a demo or platform availability.
+- [Akita Labs Inc.](https://akitalabs.ca): Publisher. 4551 Zimmerman Ave, Niagara Falls, ON, Canada.

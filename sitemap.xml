@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://akitalabsinc.github.io/meshtoshape-downloads/</loc>
+    <image:image><image:loc>https://akitalabsinc.github.io/meshtoshape-downloads/assets/mesh-to-solid.webp</image:loc></image:image>
+    <image:image><image:loc>https://akitalabsinc.github.io/meshtoshape-downloads/assets/face-clusters.webp</image:loc></image:image>
+    <image:image><image:loc>https://akitalabsinc.github.io/meshtoshape-downloads/assets/workspace.webp</image:loc></image:image>
+    <image:image><image:loc>https://akitalabsinc.github.io/meshtoshape-downloads/assets/step-export.webp</image:loc></image:image>
+  </url>
+</urlset>
